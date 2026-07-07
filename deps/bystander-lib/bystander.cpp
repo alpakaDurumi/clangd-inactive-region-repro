@@ -1,0 +1,1 @@
+int bystander_global;
